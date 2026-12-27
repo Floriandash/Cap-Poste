@@ -1,0 +1,41 @@
+{
+  "name": "candidature-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent personnel local de recherche d'emploi et de préparation de candidatures, assisté par IA",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/launcher/start.js",
+    "test": "node --import ./test/setup-base.js --test --test-concurrency=1 \"test/**/*.test.js\"",
+    "web": "node src/cli/web.js",
+    "search": "node src/cli/search.js"
+  },
+  "license": "AGPL-3.0-only",
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^18.0.6",
+    "express": "^5.2.1",
+    "imapflow": "^2.3.0",
+    "mailparser": "^3.9.37",
+    "nodemailer": "^10.0.16",
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.20.2",
+    "playwright-core": "^1.64.0",
+    "qrcode-generator": "^2.0.4",
+    "unpdf": "^1.8.1",
+    "zod": "^4.6.5"
+  },
+  "bin": {
+    "candidature": "bin/candidature.js"
+  },
+  "overrides": {
+    "htmlparser2": "12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/floriandash/candidature.git"
+  }
+}

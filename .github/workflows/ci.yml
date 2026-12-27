@@ -1,0 +1,24 @@
+name: CI
+
+# Lance la suite de tests à chaque envoi et à chaque demande de fusion, sur toutes les branches.
+# Aucun secret, aucun compte réel : les tests utilisent des données fictives et des connecteurs simulés.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test

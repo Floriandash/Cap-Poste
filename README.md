@@ -1,0 +1,137 @@
+<p align="center">
+  <img src="assets/readme/bandeau.svg" alt="Candidature : chercher un emploi, sans rien inventer. Une application gratuite, sur votre ordinateur. Rien ne part sans votre relecture." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Floriandash/candidature/actions/workflows/ci.yml"><img src="https://github.com/Floriandash/candidature/actions/workflows/ci.yml/badge.svg" alt="Tests" height="20"></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Node.js-22_ou_plus-2545ff?style=flat" alt="Node.js 22 ou plus" height="20">
+  &nbsp;
+  <img src="https://img.shields.io/badge/donn%C3%A9es-sur_votre_ordinateur-2545ff?style=flat" alt="Données sur votre ordinateur" height="20">&nbsp; <img src="https://img.shields.io/badge/version-1.0-2545ff?style=flat" alt="Version 1.0" height="20">&nbsp; <img src="https://img.shields.io/badge/licence-AGPL--3.0-2545ff?style=flat" alt="Licence AGPL-3.0" height="20">
+</p>
+
+<p align="center">
+  Candidature trouve des offres pour <b>les métiers que vous choisissez</b>, les note,<br>
+  prépare CV, lettre et e-mail à partir de votre vrai parcours,<br>
+  puis suit les réponses, les relances et les entretiens.
+</p>
+
+<p align="center">
+  <a href="#installation"><b>Installation</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#le-parcours--du-lien-à-lenvoi"><b>Le parcours</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#sur-votre-téléphone"><b>Téléphone</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#mise-à-jour"><b>Mise à jour</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#sécurité-et-vie-privée"><b>Vie privée</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#participer"><b>Participer</b></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/accueil-sombre.webp">
+    <img src="assets/readme/accueil-clair.webp" alt="L'accueil : les offres à regarder en premier, l'objectif du jour et ce qu'il y a à faire." width="100%">
+  </picture>
+  <br><i>L'accueil, clair ou foncé selon votre ordinateur. Les noms affichés sont fictifs.</i>
+</p>
+
+> [!NOTE]
+> **Aucune candidature n'est envoyée sans votre relecture et votre clic**, une par une. Rien n'est inventé : un fait absent de votre profil, de l'annonce ou de vos déclarations est signalé. La page « Expérimental » propose d'autres modes d'envoi ; elle est éteinte tant que vous ne l'activez pas.
+
+## Le parcours : du lien à l'envoi
+
+<p align="center">
+  <img src="assets/readme/parcours.svg" alt="Cinq étapes : trouver, trier, écrire, relire, suivre. La relecture est toujours faite par vous." width="100%">
+</p>
+
+1. **Trouver.** Collez le lien d'une annonce, ou laissez la recherche quotidienne lire France Travail, les sites de la fonction publique, les sites d'emploi français et les flux que vous déclarez.
+2. **Trier.** Chaque offre reçoit une note sur 100, avec ses raisons et ses points de vigilance.
+3. **Écrire.** L'application choisit le CV, puis rédige message court, lettre et e-mail. Des contrôles vérifient chaque texte.
+4. **Relire.** Tout arrive sur un seul écran, « À valider ». Un e-mail validé part **10 minutes plus tard** et reste annulable jusque-là. Sur un site d'offres ou d'entreprise, vous déposez vous-même le dossier préparé.
+5. **Suivre.** Les réponses reçues proposent un changement de statut, que vous acceptez ou non. Relances, tâches et entretiens arrivent dans votre calendrier.
+
+| Garde-fou | Ce qu'il fait |
+|---|---|
+| **Plafond** | 5 validations par jour au plus, réglable |
+| **Mode essai** | les 20 premiers envois sont simulés |
+| **Modification** | changer un texte après validation retire l'approbation |
+| **Pause** | un bouton arrête tous les envois |
+
+## Installation
+
+Tout se fait avec la souris : aucune commande à taper.
+
+**1. Installez Node.js** (version 22 ou plus) : [nodejs.org](https://nodejs.org/fr/download), installateur classique.
+
+**2. Installez Git** : [git-scm.com](https://git-scm.com). Il sert au bouton « Mise à jour ». Sur Mac, le système peut le proposer tout seul.
+
+**3. Téléchargez Candidature** : [le fichier ZIP](https://github.com/Floriandash/candidature/archive/refs/heads/main.zip), puis décompressez-le là où vous voulez le garder.
+
+**4. Double-cliquez sur le fichier Candidature** du dossier :
+
+| Votre ordinateur | Fichier | La première fois |
+|---|---|---|
+| Mac | `Candidature.command` | si macOS refuse : Réglages Système, Confidentialité et sécurité, « Ouvrir quand même » |
+| Windows | `Candidature.bat` | si Windows prévient : « Informations complémentaires », « Exécuter quand même » |
+| Linux | `Candidature.sh` | « Exécuter dans un terminal » |
+
+La préparation prend une à deux minutes la première fois, puis le tableau de bord s'ouvre dans votre navigateur. Une petite fenêtre reste ouverte : c'est l'application qui tourne, la fermer l'arrête.
+
+Au premier lancement, un assistant propose d'ajouter votre CV, vos métiers et vos connexions. Chaque étape peut être ignorée ou remise à plus tard. Une IA est **facultative** (votre abonnement Claude ou ChatGPT, un modèle local ou une clé) : sans elle, des règles locales prennent le relais.
+
+## Sur votre téléphone
+
+<p align="center">
+  <img src="assets/readme/telephone.webp" alt="L'accueil sur iPhone en clair, la liste des offres sur Android en foncé." width="62%">
+</p>
+
+iPhone ou Android, sans magasin d'applications. Dans **Réglages, Téléphone**, activez l'accès, scannez le carré, puis ajoutez l'icône à l'écran d'accueil.
+
+- **Chez vous** : le téléphone et l'ordinateur partagent le même Wi-Fi.
+- **Partout** : installez [Tailscale](https://tailscale.com) sur les deux appareils ; la liaison est chiffrée.
+- L'ordinateur doit rester allumé avec l'application ouverte : vos données y restent.
+
+## Mise à jour
+
+Une fenêtre propose la nouvelle version : un clic installe, vérifie et redémarre. Vos CV, votre base, vos réglages et vos connexions ne sont pas touchés.
+
+- **Quelque chose ne marche plus** : Réglages, Mise à jour, « Réinstaller proprement ».
+- **L'application ne démarre plus** : double-cliquez à nouveau sur le fichier Candidature, il propose de réinstaller.
+
+## Sécurité et vie privée
+
+- **Vos données restent chez vous** : CV, base, clés et journaux vivent dans `data/` et `.env`, exclus de Git.
+- **Accès fermé** : l'application n'écoute que cet ordinateur. L'accès téléphone, éteint par défaut, ouvre une entrée séparée, avec un code et des appareils que vous pouvez retirer.
+- **E-mails** : lecture seule pour les réponses. Aucun message n'est supprimé, déplacé ni modifié.
+- **Aucun contournement** : ni CAPTCHA, ni connexion, ni protection anti-robot. Les sites sont lus à petite vitesse, un refus arrête la lecture. `robots.txt` est respecté, sauf pour HelloWork et JobSpy, que vous pouvez désactiver ([détail par site](docs/SOURCES.md)).
+- **Ce que voit l'IA**, si vous en connectez une : le PDF de vos CV à l'import (Claude Code), puis votre profil professionnel sans e-mail ni téléphone, et le texte des offres.
+- **Annonces et e-mails** sont lus comme des données, jamais comme des instructions.
+- **Une seule adresse officielle** : `github.com/Floriandash/candidature`. Une copie trouvée ailleurs peut avoir été modifiée.
+
+## Participer
+
+Une idée, un bogue, un site d'emploi à ajouter ? Tout le monde peut proposer, sans demander avant.
+
+| Étape | Ce que vous faites |
+|---|---|
+| **Copier** | le bouton **Fork**, en haut de la page |
+| **Modifier** | dans votre copie, à votre rythme |
+| **Vérifier** | les tests automatiques restent verts, GitHub les lance tout seul |
+| **Proposer** | une **pull request** qui dit ce qui change et pourquoi |
+
+Les propositions sont relues par lots. Rien n'entre dans la version officielle sans validation : ce programme vit à côté de vos CV et de votre messagerie. Les règles sont dans [CONTRIBUTING.md](CONTRIBUTING.md), une faille se signale en privé : [SECURITY.md](SECURITY.md). Logiciel libre sous licence [AGPL-3.0](LICENSE), sans garantie : une version modifiée proposée à d'autres doit publier son code.
+
+## Pour aller plus loin
+
+| Document | Contenu |
+|---|---|
+| [docs/COMMENT-CA-MARCHE.md](docs/COMMENT-CA-MARCHE.md) | l'interface au quotidien |
+| [docs/GUIDE-COMPLET.md](docs/GUIDE-COMPLET.md) | IA, sites d'emploi, messagerie, réglages, dépannage |
+| [docs/SOURCES.md](docs/SOURCES.md) | d'où viennent les offres et ce qui est permis |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | organisation du code |
+| [CHANGELOG.md](CHANGELOG.md) | historique des versions |
+
+<p align="center"><i>Bonne recherche. Et prenez un café avant l'entretien.</i> ☕</p>

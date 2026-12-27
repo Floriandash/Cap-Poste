@@ -1,0 +1,33 @@
+# Secrets & données privées — NE JAMAIS COMMITER
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-journal
+*.sqlite*
+*.pem
+*.key
+token*.json
+msal-cache*
+
+# CV et documents personnels
+*.pdf
+*.docx
+cv/
+uploads/
+
+# Logs / sorties générées
+logs/
+*.log
+outbox/
+generated/
+
+# Dépendances / divers
+node_modules/
+coverage/
+.DS_Store
+Thumbs.db
+
+# Copies de pages web enregistrées à la main (contenu de tiers, à ne pas versionner)
+/home*.html

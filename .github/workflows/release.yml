@@ -1,0 +1,55 @@
+name: Release
+
+# Publie une « Release » GitHub pour la version indiquée dans package.json, avec les notes de CHANGELOG.md.
+# Se déclenche quand package.json ou CHANGELOG.md changent sur main (ou manuellement) ; sans effet si la release existe déjà.
+# L'étiquette (v0.3.0…) est créée par la release elle-même, sur le commit courant.
+on:
+  push:
+    branches: [main]
+    paths: ['package.json', 'CHANGELOG.md', '.github/workflows/release.yml']
+  workflow_dispatch:
+
+# lecture seule par défaut : seul le travail de publication peut écrire
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+
+  release:
+    # aucune publication si la suite de tests échoue
+    needs: tests
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version et notes
+        id: v
+        run: |
+          version=$(node -p "require('./package.json').version")
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+          awk -v v="$version" '$0 ~ "^## " v " " {found=1; next} /^## / && found {exit} found' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "Version $version" > notes.md
+          cat notes.md
+      - name: Créer la release (si elle n'existe pas)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ steps.v.outputs.tag }}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "La release $tag existe déjà : rien à faire."
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --title "Candidature $tag" --notes-file notes.md
+          fi

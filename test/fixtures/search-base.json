@@ -1,0 +1,139 @@
+{
+  "_comment": "Préférences de recherche par défaut (aucune donnée personnelle). Pour vos réglages perso : data/search.local.json (écrit par la page « Réglages ») ou variables .env — voir docs/COMMENT-CA-MARCHE.md.",
+  "targets": [
+    {
+      "id": "communication",
+      "label": "Chargé de communication",
+      "enabled": true,
+      "titles": [
+        "chargé de communication",
+        "chargée de communication",
+        "chargé de communication interne",
+        "chargé de communication externe",
+        "chargé de communication digitale",
+        "chargé de communication institutionnelle",
+        "chargé de communication éditoriale",
+        "chargé de communication corporate",
+        "chef de projet communication",
+        "responsable communication",
+        "responsable communication junior",
+        "communication institutionnelle",
+        "communication corporate"
+      ]
+    },
+    {
+      "id": "business-developer",
+      "label": "Business developer (junior)",
+      "enabled": true,
+      "titles": [
+        "business developer",
+        "business developer junior",
+        "business development",
+        "business development representative",
+        "chargé de développement commercial",
+        "chargée de développement commercial",
+        "développeur commercial",
+        "développeuse commerciale",
+        "chargé d'affaires",
+        "ingénieur d'affaires junior",
+        "sales development representative",
+        "sdr",
+        "account executive junior",
+        "commercial b2b"
+      ]
+    }
+  ],
+  "excludeTitleKeywords": [
+    "stage",
+    "stagiaire",
+    "alternance",
+    "apprenti",
+    "directeur",
+    "directrice",
+    "head of",
+    "vp ",
+    "senior",
+    "téléconseiller",
+    "télévendeur",
+    "vendeur",
+    "vendeuse"
+  ],
+  "contractTypes": [
+    "CDI",
+    "CDD"
+  ],
+  "maxAgeDays": 30,
+  "location": {
+    "home": "Suresnes",
+    "maxDistanceKm": 25,
+    "includeRemote": true,
+    "unknownLocation": "keep",
+    "places": [
+      {
+        "name": "Suresnes",
+        "insee": "92073",
+        "tier": 1
+      },
+      {
+        "name": "Courbevoie",
+        "insee": "92026",
+        "tier": 1
+      },
+      {
+        "name": "Nanterre",
+        "insee": "92050",
+        "tier": 1
+      },
+      {
+        "name": "Paris",
+        "insee": "75056",
+        "tier": 1
+      },
+      {
+        "name": "Levallois-Perret",
+        "insee": "92044",
+        "tier": 2
+      },
+      {
+        "name": "Neuilly-sur-Seine",
+        "insee": "92051",
+        "tier": 2
+      },
+      {
+        "name": "Boulogne-Billancourt",
+        "insee": "92012",
+        "tier": 2
+      },
+      {
+        "name": "Issy-les-Moulineaux",
+        "insee": "92040",
+        "tier": 2
+      }
+    ]
+  },
+  "sources": {
+    "francetravail": {
+      "enabled": true
+    },
+    "jobspy": {
+      "enabled": false,
+      "sites": [
+        "indeed",
+        "hellowork"
+      ]
+    },
+    "alerts": {
+      "enabled": true,
+      "days": 14
+    },
+    "feeds": [],
+    "careerSites": [],
+    "servicepublic": {
+      "enabled": false
+    },
+    "emploiterritorial": {
+      "enabled": false
+    }
+  },
+  "relevance": "normal"
+}
