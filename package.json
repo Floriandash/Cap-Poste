@@ -15,17 +15,17 @@
   },
   "license": "AGPL-3.0-only",
   "dependencies": {
-    "better-sqlite3": "^13.0.3",
-    "dotenv": "^18.0.6",
-    "express": "^5.2.1",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "imapflow": "^2.3.0",
     "mailparser": "^3.9.37",
     "nodemailer": "^10.0.16",
     "pdf-lib": "^1.17.1",
-    "pdfkit": "^0.20.2",
-    "playwright-core": "^1.64.0",
+    "pdfkit": "^0.21.0",
+    "playwright-core": "^1.66.1",
     "qrcode-generator": "^2.0.4",
-    "unpdf": "^1.8.1",
+    "unpdf": "^3.1.0",
     "zod": "^4.6.5"
   },
   "bin": {
