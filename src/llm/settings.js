@@ -66,7 +66,7 @@ const geminiCredsFile = (env) => path.join(geminiHome(env), 'oauth_creds.json');
 /**
  * Connexion de Gemini CLI (« Login with Google ») SANS passer par un terminal : on lance le programme officiel en mode non interactif,
  * on répond « oui » à sa question « Ouvrir la page d'authentification dans votre navigateur ? », il ouvre lui-même la page Google ;
- * on attend l'apparition de ses identifiants (fichier du programme, jamais lu par Candidature), puis on l'arrête.
+ * on attend l'apparition de ses identifiants (fichier du programme, jamais lu par Cap Poste), puis on l'arrête.
  * Sans navigateur utilisable (serveur sans écran, SSH), le programme refuse : le message l'explique.
  * `wait: true` (terminal) attend la fin de la connexion ; sinon (web) on rend la main après `waitMs` et la connexion continue en arrière-plan.
  */
@@ -127,12 +127,12 @@ function geminiLogin(ai, env, { spawnImpl = spawn, onDone = () => {}, waitMs = 4
 
 /**
  * Lance la connexion OFFICIELLE du programme (navigateur), sur cet ordinateur (elle ouvre le navigateur).
- * Aucun jeton n'est lu par Candidature. Renvoie l'adresse de connexion affichée par le programme (à ouvrir si le navigateur ne s'ouvre pas).
+ * Aucun jeton n'est lu par Cap Poste. Renvoie l'adresse de connexion affichée par le programme (à ouvrir si le navigateur ne s'ouvre pas).
  */
 export function startLogin(id, ai, env, opts = {}) {
   const { spawnImpl = spawn, onDone = () => {}, waitMs = 4000 } = opts;
   if (id === 'gemini') return geminiLogin(ai, env, { ...opts, onDone });
-  if (id === 'antigravity') return Promise.resolve({ started: false, message: 'La connexion se fait dans un terminal : lancez « agy » une fois et connectez votre compte Google. Candidature ne lit aucun jeton. Revenez ensuite cliquer sur « Tester ».' });
+  if (id === 'antigravity') return Promise.resolve({ started: false, message: 'La connexion se fait dans un terminal : lancez « agy » une fois et connectez votre compte Google. Cap Poste ne lit aucun jeton. Revenez ensuite cliquer sur « Tester ».' });
   const c = cliOf(id, ai, env);
   if (!c) return Promise.resolve({ started: false, message: 'Pas de connexion par navigateur pour ce moteur.' });
   return new Promise((resolve) => {

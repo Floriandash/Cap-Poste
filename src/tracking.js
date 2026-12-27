@@ -135,7 +135,7 @@ export function icsEvent({ uid, kind, start, place = '', title, description = ''
 
 /** Fichier .ics complet (importable dans Apple Agenda, Outlook, Google Agenda, Thunderbird…). */
 export function icsDocument(events) {
-  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Candidature//Suivi//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', ...events, 'END:VCALENDAR'].join('\r\n') + '\r\n';
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cap Poste//Suivi//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', ...events, 'END:VCALENDAR'].join('\r\n') + '\r\n';
 }
 
 /** Liens « ajouter à l'agenda » (Google Agenda, Outlook Web) : ouverts seulement sur clic de l'utilisateur. */

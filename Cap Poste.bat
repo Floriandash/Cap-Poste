@@ -1,5 +1,5 @@
 @echo off
-rem Windows : double-cliquez sur ce fichier pour ouvrir Candidature. Laissez la fenetre ouverte pendant l'utilisation.
+rem Windows : double-cliquez sur ce fichier pour ouvrir Cap Poste. Laissez la fenetre ouverte pendant l'utilisation.
 cd /d "%~dp0"
 where node >nul 2>nul
 if errorlevel 1 (

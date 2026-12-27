@@ -4,7 +4,7 @@ import { phonePage, phoneHome } from './views-phone.js';
 
 export function registerPhoneRoutes(app, { ctx, csrf, send, back, wrap, flash }) {
   const HOME = '/reglages/telephone';
-  const need = () => { if (!ctx.phone) throw new WorkflowError('Accès téléphone indisponible : relancez l’application (fichier Candidature).'); return ctx.phone; };
+  const need = () => { if (!ctx.phone) throw new WorkflowError('Accès téléphone indisponible : relancez l’application (fichier Cap Poste).'); return ctx.phone; };
   const action = (fn) => wrap(async (req, res) => {
     try { back(res, HOME, await fn(req)); } catch (e) { if (!(e instanceof WorkflowError)) throw e; back(res, HOME, e.message, true); }
   });

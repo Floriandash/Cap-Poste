@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/readme/bandeau.svg" alt="Candidature : chercher un emploi, sans rien inventer. Une application gratuite, sur votre ordinateur. Rien ne part sans votre relecture." width="100%">
+  <img src="assets/readme/bandeau.svg" alt="Cap Poste : chercher un emploi, sans rien inventer. Une application gratuite, sur votre ordinateur. Rien ne part sans votre relecture." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Floriandash/candidature/actions/workflows/ci.yml"><img src="https://github.com/Floriandash/candidature/actions/workflows/ci.yml/badge.svg" alt="Tests" height="20"></a>
+  <a href="https://github.com/Floriandash/cap-poste/actions/workflows/ci.yml"><img src="https://github.com/Floriandash/cap-poste/actions/workflows/ci.yml/badge.svg" alt="Tests" height="20"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Node.js-22_ou_plus-2545ff?style=flat" alt="Node.js 22 ou plus" height="20">
   &nbsp;
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Candidature trouve des offres pour <b>les métiers que vous choisissez</b>, les note,<br>
+  Cap Poste trouve des offres pour <b>les métiers que vous choisissez</b>, les note,<br>
   prépare CV, lettre et e-mail à partir de votre vrai parcours,<br>
   puis suit les réponses, les relances et les entretiens.
 </p>
@@ -68,15 +68,15 @@ Tout se fait avec la souris : aucune commande à taper.
 
 **2. Installez Git** : [git-scm.com](https://git-scm.com). Il sert au bouton « Mise à jour ». Sur Mac, le système peut le proposer tout seul.
 
-**3. Téléchargez Candidature** : [le fichier ZIP](https://github.com/Floriandash/candidature/archive/refs/heads/main.zip), puis décompressez-le là où vous voulez le garder.
+**3. Téléchargez Cap Poste** : [le fichier ZIP](https://github.com/Floriandash/cap-poste/archive/refs/heads/main.zip), puis décompressez-le là où vous voulez le garder.
 
-**4. Double-cliquez sur le fichier Candidature** du dossier :
+**4. Double-cliquez sur le fichier Cap Poste** du dossier :
 
 | Votre ordinateur | Fichier | La première fois |
 |---|---|---|
-| Mac | `Candidature.command` | si macOS refuse : Réglages Système, Confidentialité et sécurité, « Ouvrir quand même » |
-| Windows | `Candidature.bat` | si Windows prévient : « Informations complémentaires », « Exécuter quand même » |
-| Linux | `Candidature.sh` | « Exécuter dans un terminal » |
+| Mac | `Cap Poste.command` | si macOS refuse : Réglages Système, Confidentialité et sécurité, « Ouvrir quand même » |
+| Windows | `Cap Poste.bat` | si Windows prévient : « Informations complémentaires », « Exécuter quand même » |
+| Linux | `Cap Poste.sh` | « Exécuter dans un terminal » |
 
 La préparation prend une à deux minutes la première fois, puis le tableau de bord s'ouvre dans votre navigateur. Une petite fenêtre reste ouverte : c'est l'application qui tourne, la fermer l'arrête.
 
@@ -99,7 +99,7 @@ iPhone ou Android, sans magasin d'applications. Dans **Réglages, Téléphone**,
 Une fenêtre propose la nouvelle version : un clic installe, vérifie et redémarre. Vos CV, votre base, vos réglages et vos connexions ne sont pas touchés.
 
 - **Quelque chose ne marche plus** : Réglages, Mise à jour, « Réinstaller proprement ».
-- **L'application ne démarre plus** : double-cliquez à nouveau sur le fichier Candidature, il propose de réinstaller.
+- **L'application ne démarre plus** : double-cliquez à nouveau sur le fichier Cap Poste, il propose de réinstaller.
 
 ## Sécurité et vie privée
 
@@ -109,7 +109,7 @@ Une fenêtre propose la nouvelle version : un clic installe, vérifie et redéma
 - **Aucun contournement** : ni CAPTCHA, ni connexion, ni protection anti-robot. Les sites sont lus à petite vitesse, un refus arrête la lecture. `robots.txt` est respecté, sauf pour HelloWork et JobSpy, que vous pouvez désactiver ([détail par site](docs/SOURCES.md)).
 - **Ce que voit l'IA**, si vous en connectez une : le PDF de vos CV à l'import (Claude Code), puis votre profil professionnel sans e-mail ni téléphone, et le texte des offres.
 - **Annonces et e-mails** sont lus comme des données, jamais comme des instructions.
-- **Une seule adresse officielle** : `github.com/Floriandash/candidature`. Une copie trouvée ailleurs peut avoir été modifiée.
+- **Une seule adresse officielle** : `github.com/Floriandash/cap-poste`. Une copie trouvée ailleurs peut avoir été modifiée.
 
 ## Participer
 

@@ -166,7 +166,7 @@ Vous n'avez jamais à ouvrir ce fichier : **Réglages, Configuration avancée** 
 | France Travail refuse la connexion | identifiants incorrects, ou API « Offres d'emploi » non souscrite |
 | Aucune offre | vérifiez vos métiers (Métiers et zone) et les sources actives (Sites d'emploi), puis relancez la recherche |
 | Quelque chose ne marche plus | Réglages, Diagnostic ; puis Mise à jour, « Réinstaller proprement » |
-| L'application ne s'ouvre plus | double-cliquez à nouveau sur le fichier Candidature |
+| L'application ne s'ouvre plus | double-cliquez à nouveau sur le fichier Cap Poste |
 
 ## Pour les développeurs
 

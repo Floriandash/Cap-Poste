@@ -27,7 +27,7 @@ const INSTALL = html`<div class="grid2 install"><div class="card"><h3>iPhone, iP
 <div class="card"><h3>Android</h3><ol><li>Ouvrez cette page dans <b>Chrome</b>.</li><li>Touchez le menu <b>⋮</b>, puis <b>Ajouter à l’écran d’accueil</b>.</li><li>Sans adresse en https, Chrome garde sa barre d’adresse ; tout le reste fonctionne.</li></ol></div></div>`;
 
 export function phonePage({ st, csrf, msg, err }) {
-  if (!st) return layout({ title: 'Téléphone', msg, err, body: html`<p class="crumb"><a href="/reglages">← Réglages</a></p><h1>Sur votre téléphone</h1><div class="card"><p style="margin:0">Relancez l’application (fichier Candidature) pour utiliser cet accès.</p></div>` });
+  if (!st) return layout({ title: 'Téléphone', msg, err, body: html`<p class="crumb"><a href="/reglages">← Réglages</a></p><h1>Sur votre téléphone</h1><div class="card"><p style="margin:0">Relancez l’application (fichier Cap Poste) pour utiliser cet accès.</p></div>` });
   const main = st.addresses[0];
   const url = main ? `http://${main.address}:${st.port}` : null;
   const off = html`<h2>1. Choisir le réseau</h2><div class="card">${form(`${H}/activer`, csrf, html`${networks(null)}<div class="actions"><button class="primary">Activer l’accès téléphone</button></div>`)}

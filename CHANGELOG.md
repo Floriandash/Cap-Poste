@@ -2,7 +2,9 @@
 
 ## 1.0.0 — Première version publique
 
-- **Tout se passe dans le tableau de bord** : on ouvre l'application en double-cliquant sur le fichier « Candidature » (Mac, Windows, Linux).
+L'application s'appelle **Cap Poste**.
+
+- **Tout se passe dans le tableau de bord** : on ouvre l'application en double-cliquant sur le fichier « Cap Poste » (Mac, Windows, Linux).
 - **Offres** : recherche sur les sites français, note de chaque offre, ajout d'une annonce en collant son lien.
 - **Candidatures** : CV choisi, lettre et message préparés à partir de votre profil vérifié. Rien n'est envoyé sans votre relecture et votre clic.
 - **Suivi** : étapes, relances, calendrier, organisation et analyse.

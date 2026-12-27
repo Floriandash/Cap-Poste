@@ -100,6 +100,6 @@ Un test par phase (`test/phase1-…` à `phase8-…`) ; les phases ont été val
 
 ## Démarrage
 
-* `Candidature.command` / `.bat` / `.sh` (double-clic) → `src/launcher/start.js` : prépare `.env` et `data/`, installe les composants, relie un téléchargement ZIP au dépôt, ouvre l'application (ou la page déjà ouverte) et propose de réinstaller si elle ne démarre pas.
+* `Cap Poste.command` / `.bat` / `.sh` (double-clic) → `src/launcher/start.js` : prépare `.env` et `data/`, installe les composants, relie un téléchargement ZIP au dépôt, ouvre l'application (ou la page déjà ouverte) et propose de réinstaller si elle ne démarre pas.
 * `src/cli/web.js` : serveur du tableau de bord. `src/cli/search.js` : la recherche seule, lancée par la tâche planifiée du système.
 * `src/launcher/update.js` (et `web-update.js`, `update-cli.js`) : mise à jour et réinstallation depuis la page Mise à jour.

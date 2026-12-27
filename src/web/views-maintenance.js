@@ -91,7 +91,7 @@ ${g.state === 'ok' && g.behind > 0 ? html`<div class="card upd-news"><h2 style="
 ${postForm('/maj/verifier', csrf, html`<button>${icon('update')} Vérifier maintenant</button>`)}
 ${g.state === 'ok' && g.dirty ? html`<div class="msg err">Vous avez modifié des fichiers du programme (${g.dirtyFiles.join(', ')}). Ils seront mis de côté avant le remplacement ; rien n'est perdu.</div>` : ''}</div>
 ${g.state === 'ok' && !running ? html`<div class="open-list">${openRow({ title: 'Réinstaller proprement', text: 'si quelque chose ne marche plus', edit: 'Voir', body: html`<p>Remplace le programme par la version publiée et réinstalle ce dont il a besoin. Vos données ne sont pas touchées.</p>${actionForm('repair', 'Réinstaller proprement', false)}` })}</div>` : ''}
-<p class="meta">Pour ouvrir l’application : double-cliquez sur le fichier <b>Candidature</b> du dossier <code>${APP_DIR}</code>.</p>
+<p class="meta">Pour ouvrir l’application : double-cliquez sur le fichier <b>Cap Poste</b> du dossier <code>${APP_DIR}</code>.</p>
 ${technical}`,
   });
 }

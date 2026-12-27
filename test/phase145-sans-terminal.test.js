@@ -16,8 +16,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 test('lanceurs à double-clic : présents, exécutables, et pointent sur le démarrage', () => {
-  for (const f of ['Candidature.command', 'Candidature.sh', 'Candidature.bat']) assert.match(read(f), /node src[/\\]launcher[/\\]start\.js/, f);
-  if (process.platform !== 'win32') for (const f of ['Candidature.command', 'Candidature.sh']) assert.ok(fs.statSync(path.join(ROOT, f)).mode & 0o100, `${f} exécutable`);
+  for (const f of ['Cap Poste.command', 'Cap Poste.sh', 'Cap Poste.bat']) assert.match(read(f), /node src[/\\]launcher[/\\]start\.js/, f);
+  if (process.platform !== 'win32') for (const f of ['Cap Poste.command', 'Cap Poste.sh']) assert.ok(fs.statSync(path.join(ROOT, f)).mode & 0o100, `${f} exécutable`);
 });
 
 test('premier démarrage : .env et data/ créés une seule fois, rien n’est écrasé ; composants manquants repérés', () => {

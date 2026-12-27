@@ -16,7 +16,7 @@ export const GEMINI_INSTALL_HELP = [
 export const ANTIGRAVITY_INSTALL_HELP = [
   'EXPÉRIMENTAL : Antigravity CLI (commande « agy ») de Google, avec votre compte Google personnel, sans clé d’API.',
   'Installer Antigravity CLI : antigravity.google/download (programme officiel, pas de paquet npm).',
-  'Se connecter une seule fois, dans un terminal : lancez « agy » et suivez la connexion Google. Candidature ne lit ni ne copie aucun jeton.',
+  'Se connecter une seule fois, dans un terminal : lancez « agy » et suivez la connexion Google. Cap Poste ne lit ni ne copie aucun jeton.',
   'Non vérifié : les limites d’usage des comptes personnels et l’autorisation d’un usage par un autre programme ne sont pas documentées par Google. Désactivé par défaut ; testez avec le bouton « Tester » avant de vous y fier.',
 ];
 export const OLLAMA_INSTALL_HELP = [

@@ -1,6 +1,6 @@
 # Sécurité
 
-Candidature manipule des données sensibles : CV, coordonnées, réponses de recruteurs, accès à une boîte e-mail. Merci de signaler toute faille.
+Cap Poste manipule des données sensibles : CV, coordonnées, réponses de recruteurs, accès à une boîte e-mail. Merci de signaler toute faille.
 
 ## Signaler une faille
 
@@ -23,4 +23,4 @@ Seule la dernière version publiée est corrigée  : page Mise à jour.
 
 ## Si vous utilisez une copie modifiée
 
-Toute copie publiée par quelqu'un d'autre est sous sa seule responsabilité. La version d'origine est celle de `github.com/Floriandash/candidature`. Une copie inconnue peut lire vos CV et votre messagerie : ne l'installez pas sans confiance.
+Toute copie publiée par quelqu'un d'autre est sous sa seule responsabilité. La version d'origine est celle de `github.com/Floriandash/cap-poste`. Une copie inconnue peut lire vos CV et votre messagerie : ne l'installez pas sans confiance.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * DÉMARRAGE par double-clic (Candidature.command, Candidature.bat, Candidature.sh) : prépare le dossier, puis ouvre le
+ * DÉMARRAGE par double-clic (Cap Poste.command, Cap Poste.bat, Cap Poste.sh) : prépare le dossier, puis ouvre le
  * tableau de bord web dans le navigateur. Rien à taper : tout le reste se fait à l'écran.
  * N'utilise que des modules de Node tant que les dépendances ne sont pas installées.
  */
@@ -67,7 +67,7 @@ export async function alreadyRunning(port, { fetchImpl = fetch, tries = 20 } = {
   for (let p = port; p < port + tries; p += 1) {
     try {
       const r = await fetchImpl(`http://127.0.0.1:${p}/manifest.webmanifest`, { signal: AbortSignal.timeout(700) });
-      if (r.ok && (await r.text()).includes('Candidature')) return `http://127.0.0.1:${p}`;
+      if (r.ok && (await r.text()).match(/Cap Poste|Candidature/)) return `http://127.0.0.1:${p}`;
     } catch { /* rien à cette adresse */ }
   }
   return null;

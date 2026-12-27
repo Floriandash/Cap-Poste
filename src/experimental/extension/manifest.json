@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Candidature : remplir un formulaire",
+  "name": "Cap Poste : remplir un formulaire",
   "version": "1.0",
   "description": "Remplit un formulaire de candidature avec votre profil. N'envoie jamais rien : le bouton « Envoyer » reste à vous.",
   "permissions": ["activeTab", "scripting"],

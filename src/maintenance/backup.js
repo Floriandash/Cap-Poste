@@ -90,7 +90,7 @@ function readArchive(buf) {
   } catch (e) {
     throw new Error(`Archive illisible : ${e.message}`);
   }
-  if (!raw) throw new Error('Ce fichier n’est pas une sauvegarde Candidature (data.json absent).');
+  if (!raw) throw new Error('Ce fichier n’est pas une sauvegarde Cap Poste (data.json absent).');
   let data;
   try {
     data = JSON.parse(raw.toString('utf8'));

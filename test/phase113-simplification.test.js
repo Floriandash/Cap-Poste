@@ -46,9 +46,9 @@ test('Découpe par domaine : les vues déplacées restent accessibles depuis vie
 test('README réduit : installation sans nom de branche, parcours en bref, le détail dans docs/ (liens valides)', () => {
   const md = fs.readFileSync('README.md', 'utf8');
   assert.ok(md.split('\n').length < 220, 'README court');
-  assert.match(md, /github\.com\/Floriandash\/candidature\/archive\/refs\/heads\/main\.zip/, 'téléchargement en ZIP');
+  assert.match(md, /github\.com\/Floriandash\/cap-poste\/archive\/refs\/heads\/main\.zip/, 'téléchargement en ZIP');
   assert.ok(!md.includes('```bash'), 'aucune commande à taper pour utiliser l’application');
-  for (const f of ['Candidature.command', 'Candidature.bat', 'Candidature.sh']) assert.ok(md.includes(f) && fs.existsSync(f), f);
+  for (const f of ['Cap Poste.command', 'Cap Poste.bat', 'Cap Poste.sh']) assert.ok(md.includes(f) && fs.existsSync(f), f);
   assert.match(md, /## Le parcours : du lien à l'envoi/);
   assert.match(md, /10 minutes plus tard/);
   for (const [, link] of md.matchAll(/\]\(((?:docs\/)?[A-Z][\w-]*\.md)\)/g)) assert.ok(fs.existsSync(link), `lien ${link}`);

@@ -120,7 +120,7 @@ export async function sendSelfTest(ctx, { address, at = new Date() } = {}) {
   const test = { kind: route.kind, address: to, code, at: at.toISOString() };
   const pdf = Buffer.from(await essaiPdf(code));
   try {
-    await route.sender.send({ to, subject: `Essai de Candidature ${code}`, text: `Ceci est un essai envoyé par votre application Candidature.\n\nSi vous lisez ce message avec sa pièce jointe, l’envoi fonctionne.\nCode : ${code}`, attachments: [{ name: `Essai ${code}.pdf`, contentType: 'application/pdf', content: pdf }] });
+    await route.sender.send({ to, subject: `Essai de Cap Poste ${code}`, text: `Ceci est un essai envoyé par votre application Cap Poste.\n\nSi vous lisez ce message avec sa pièce jointe, l’envoi fonctionne.\nCode : ${code}`, attachments: [{ name: `Essai ${code}.pdf`, contentType: 'application/pdf', content: pdf }] });
     save(db, { test: { ...test, status: 'sent' } });
     logger?.log({ source: 'send', action: 'experimental.test', result: `essai ${code} remis à la messagerie (${route.kind}) : réception à confirmer` });
     return { code, to };
@@ -134,7 +134,7 @@ export async function sendSelfTest(ctx, { address, at = new Date() } = {}) {
 async function essaiPdf(code) {
   const { PDFDocument } = await import('pdf-lib');
   const doc = await PDFDocument.create();
-  doc.addPage([400, 200]).drawText(`Essai de Candidature : ${code}`, { x: 40, y: 100, size: 16 });
+  doc.addPage([400, 200]).drawText(`Essai de Cap Poste : ${code}`, { x: 40, y: 100, size: 16 });
   return doc.save();
 }
 

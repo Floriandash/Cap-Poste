@@ -1,4 +1,4 @@
-# Participer à Candidature
+# Participer à Cap Poste
 
 Tout le monde peut proposer une correction ou une idée. Aucune autorisation n'est à demander pour commencer.
 

@@ -276,7 +276,7 @@ export const STATUS_FR = STATUT_LABELS;
 /** Pages du menu « Réglages & outils » (pour mettre l'entrée en évidence quand l'une d'elles est affichée). */
 export const MENU_PATHS = ['/settings', '/ia', '/comptes', '/agregateurs', '/importer-annonce', '/planification', '/configuration', '/reglages/objectif', '/reglages/suivi', '/improvements', '/diagnostic', '/maj', '/logs', '/aide'];
 
-/** Entrées du menu (l'accueil s'ouvre par le logo « Recherche d'emploi »). Sur téléphone : les quatre premières en bas de l'écran, les autres dans « Plus ». */
+/** Entrées du menu (l'accueil s'ouvre par le logo « Cap Poste »). Sur téléphone : les quatre premières en bas de l'écran, les autres dans « Plus ». */
 const NAV = [
   ['/all', 'search', 'Offres', 'Toutes les offres'], ['/candidatures', 'send', 'Candidatures', 'Candidatures'], ['/organisation', 'check', 'Organisation', 'Organisation'],
   ['/profile', 'user', 'Profil', 'Mon profil : parcours, CV, lettres, réalisations'], ['/analytics', 'chart', 'Analyse', 'Analyse'], ['/reglages', 'settings', 'Réglages', 'Réglages'],
@@ -287,7 +287,7 @@ const NAV_HTML = html`<nav class="tiles" aria-label="Navigation principale">${NA
 /** `refresh` : rechargement régulier ; `refreshNoJs` : seulement sans JavaScript (sinon la page se met à jour sur place). */
 export function layout({ title, body, msg, err, refresh = 0, refreshNoJs = 0 }) {
   return html`<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark">${refresh ? raw(`<meta http-equiv="refresh" content="${Number(refresh)}">`) : ''}${refreshNoJs ? raw(`<noscript><meta http-equiv="refresh" content="${Number(refreshNoJs)}"></noscript>`) : ''}
-<title>${title} · Recherche d'emploi</title><link rel="stylesheet" href="/static/style.css"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f8f6"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1030"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Emploi"><link rel="apple-touch-icon" href="/icones/icone-180.png"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"></head><body>
+<title>${title} · Cap Poste</title><link rel="stylesheet" href="/static/style.css"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f8f6"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1030"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Emploi"><link rel="apple-touch-icon" href="/icones/icone-180.png"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/icon.svg" type="image/svg+xml"></head><body>
 <header><div class="wrap"><!--update-badge--><div class="navbar">${NAV_HTML}</div></div></header>
 <!--update-popup--><main class="wrap">${msg ? html`<div class="msg ${err ? 'err' : ''}" role="status">${msg}</div>` : ''}${body}</main>
 <div class="wrap"><footer>Vos données restent sur cette machine. Rien n'est envoyé sans votre validation. · <span class="ver" title="Page ancienne ? Ouvrez la page Mise à jour."><!--version-->Version ${APP_VERSION}<!--/version--></span></footer></div></body></html>`;
@@ -584,7 +584,7 @@ export function aidePage() {
 <p class="meta">Un assistant de recherche d'emploi <b>local</b> : tout reste sur votre ordinateur. <b>Rien n'est envoyé sans votre validation.</b></p>
 <h2>Au quotidien</h2>
 <div class="card"><ol>
-<li><b>Accueil</b> (le logo « Recherche d’emploi », en haut) : les offres à regarder en premier, votre <a href="/reglages/objectif">objectif</a>, ce qu’il y a à faire et ce qui arrive. « Chercher de nouvelles offres » lance la recherche.</li>
+<li><b>Accueil</b> (le logo « Cap Poste », en haut) : les offres à regarder en premier, votre <a href="/reglages/objectif">objectif</a>, ce qu’il y a à faire et ce qui arrive. « Chercher de nouvelles offres » lance la recherche.</li>
 <li><b>Offres</b> : la liste à gauche, l’annonce à droite. Cherchez un mot (poste, entreprise, logiciel), triez, filtrez par date, note, lieu ou télétravail, puis choisissez : préparer, garder pour plus tard ou pas intéressé. Chaque note est expliquée. « Enregistrer cette recherche » garde vos filtres et compte les offres arrivées depuis votre dernière visite. « Trier une par une » montre une offre à la fois.</li>
 <li><b>Candidatures</b> : préparez une offre, relisez la lettre, validez, puis envoyez par e-mail ou postulez sur le site. Chaque offre a une seule page et trois onglets : l'annonce, ma candidature (CV, lettre, e-mail) et le suivi (réponses, entretien, contacts, notes).</li>
 <li><b>Profil</b> : qui vous êtes et ce qui manque, vos expériences, formations, compétences et coordonnées, puis vos CV, modèles de lettre et réalisations. Vous corrigez ce que l'outil a compris. Supprimer un CV l'efface définitivement.</li>

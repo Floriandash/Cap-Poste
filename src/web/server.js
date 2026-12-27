@@ -287,7 +287,7 @@ export function createApp(ctx, { csrfToken = crypto.randomBytes(24).toString('he
     if (expSettings(db).auto) out = out.replace(FOOT_PROMISE, 'Envoi sans relecture activé (Réglages, Expérimental).');
     let notif = 0;
     try { notif = notificationCount(db); } catch { /* le compteur est facultatif */ }
-    const brand = `<a class="brand" href="/" title="Accueil"${cur === '/' ? ' aria-current="page"' : ''}><img src="/icon.svg" alt="" width="26" height="26"><span>Recherche d’emploi</span></a>`;
+    const brand = `<a class="brand" href="/" title="Accueil"${cur === '/' ? ' aria-current="page"' : ''}><img src="/icon.svg" alt="" width="26" height="26"><span>Cap Poste</span></a>`;
     const tools = `<form class="gsearch" method="get" action="/recherche-globale" role="search"><input type="search" name="q" placeholder="Rechercher…" aria-label="Recherche globale" maxlength="100"></form><a class="bell" href="/notifications" title="Notifications" aria-label="Notifications${notif ? ` : ${notif} urgente${notif > 1 ? 's' : ''}` : ''}">${icon('bell')}${notif ? `<span class="badge">${notif > 9 ? '9+' : notif}</span>` : ''}</a>`;
     out = out.replace('<!--update-badge-->', `<div class="updbar">${brand}${badge}${tools}${themeBtn}</div>`).replace(/<!--version-->[\s\S]*?<!--\/version-->/, res.req.phone ? `Version ${V.APP_VERSION}` : versionNote()).replace('<!--update-popup-->', res.req.phone ? '' : updatePopup(cur));
     if (res.req.phone) out = out.replace('Vos données restent sur cette machine.', 'Vos données restent sur votre ordinateur.');
@@ -355,7 +355,7 @@ export function createApp(ctx, { csrfToken = crypto.randomBytes(24).toString('he
   app.get('/static/search.js', (_req, res) => res.type('application/javascript').set('Cache-Control', 'no-cache').send(SEARCH_JS));
   // installation : bureau (Chrome, Edge) et écran d'accueil du téléphone, une fois l'accès téléphone activé
   app.get('/manifest.webmanifest', (_req, res) => res.type('application/manifest+json').send(JSON.stringify({
-    name: 'Recherche d’emploi', short_name: 'Emploi', description: 'Candidature', id: '/', start_url: '/', scope: '/', display: 'standalone', lang: 'fr',
+    name: 'Cap Poste', short_name: 'Cap Poste', description: 'Cap Poste', id: '/', start_url: '/', scope: '/', display: 'standalone', lang: 'fr',
     background_color: '#f9f8f6', theme_color: '#f9f8f6',
     icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, ...[192, 512].flatMap((n) => ['any', 'maskable'].map((purpose) => ({ src: `/icones/icone-${n}.png`, sizes: `${n}x${n}`, type: 'image/png', purpose })))],
   })));

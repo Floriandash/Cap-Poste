@@ -19,7 +19,7 @@
     return null;
   }
   const info = await ask(`/extension/dossiers?url=${encodeURIComponent(url)}`);
-  if (!info) return say('Application introuvable : ouvrez Candidature sur cet ordinateur, puis recommencez.', true);
+  if (!info) return say('Application introuvable : ouvrez Cap Poste sur cet ordinateur, puis recommencez.', true);
   if (info.message) return say(info.message, true);
 
   for (const d of [{ id: '', label: 'Aucun : seulement mes coordonnées' }, ...info.dossiers]) {
