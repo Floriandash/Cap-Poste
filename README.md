@@ -17,6 +17,10 @@
 </p>
 
 <p align="center">
+  <b>Ouvert à tous : tout le monde peut proposer une amélioration.</b> <a href="#participer">Voici comment</a>.
+</p>
+
+<p align="center">
   <a href="#installation"><b>Installation</b></a>
   &nbsp;&nbsp;&nbsp;
   <a href="#le-parcours--du-lien-à-lenvoi"><b>Le parcours</b></a>
@@ -113,16 +117,16 @@ Une fenêtre propose la nouvelle version : un clic installe, vérifie et redéma
 
 ## Participer
 
-Une idée, un bogue, un site d'emploi à ajouter ? Tout le monde peut proposer, sans demander avant.
+**Tout le monde peut modifier Cap Poste, sans demander la permission.** Vous travaillez sur votre propre copie, puis vous proposez votre changement. Une idée, un bogue, un site d'emploi à ajouter : tout est bienvenu.
 
 | Étape | Ce que vous faites |
 |---|---|
-| **Copier** | le bouton **Fork**, en haut de la page |
-| **Modifier** | dans votre copie, à votre rythme |
+| **Copier** | le bouton **Fork**, en haut de la page : la copie est à vous |
+| **Modifier** | dans votre copie, sur votre ordinateur ou directement sur GitHub (le crayon d'un fichier crée la copie pour vous) |
 | **Vérifier** | les tests automatiques restent verts, GitHub les lance tout seul |
 | **Proposer** | une **pull request** qui dit ce qui change et pourquoi |
 
-Les propositions sont relues par lots. Rien n'entre dans la version officielle sans validation : ce programme vit à côté de vos CV et de votre messagerie. Les règles sont dans [CONTRIBUTING.md](CONTRIBUTING.md), une faille se signale en privé : [SECURITY.md](SECURITY.md). Logiciel libre sous licence [AGPL-3.0](LICENSE), sans garantie : une version modifiée proposée à d'autres doit publier son code.
+**Rien n'entre dans la version officielle sans tests réussis et relecture** : ce programme vit à côté de vos CV et de votre messagerie. Les propositions sont relues par lots. Pas envie de coder ? [Ouvrez une « issue »](https://github.com/Floriandash/cap-poste/issues/new) pour décrire votre idée ou le problème. Les règles sont dans [CONTRIBUTING.md](CONTRIBUTING.md), une faille se signale en privé : [SECURITY.md](SECURITY.md). Logiciel libre sous licence [AGPL-3.0](LICENSE), sans garantie : une version modifiée proposée à d'autres doit publier son code.
 
 ## Pour aller plus loin
 

@@ -1,11 +1,11 @@
 # Participer à Cap Poste
 
-Tout le monde peut proposer une correction ou une idée. Aucune autorisation n'est à demander pour commencer.
+Tout le monde peut modifier sa copie et proposer une correction ou une idée. Aucune autorisation n'est à demander pour commencer.
 
 ## En quatre étapes
 
 1. **Copiez** le dépôt (bouton **Fork**).
-2. **Modifiez** dans une branche à vous.
+2. **Modifiez** dans une branche à vous (pour un petit changement, le crayon d'un fichier sur GitHub suffit).
 3. **Testez** : `npm install` puis `npm test`. Tout doit rester vert.
 4. **Proposez** (bouton **Pull request**) en disant ce qui change et pourquoi.
 
