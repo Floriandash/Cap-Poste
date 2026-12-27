@@ -9,6 +9,7 @@
   },
   "scripts": {
     "start": "node src/launcher/start.js",
+    "desinstaller": "node src/launcher/uninstall.js",
     "test": "node --import ./test/setup-base.js --test --test-concurrency=1 \"test/**/*.test.js\"",
     "web": "node src/cli/web.js",
     "search": "node src/cli/search.js"

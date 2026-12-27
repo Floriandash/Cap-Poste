@@ -66,25 +66,32 @@
 
 ## Installation
 
-Tout se fait avec la souris : aucune commande à taper.
+Deux commandes suffisent pour installer. Ensuite, tout se passe dans le tableau de bord web.
 
-**1. Installez Node.js** (version 22 ou plus) : [nodejs.org](https://nodejs.org/fr/download), installateur classique.
+**1. Installez Node.js** (version 22 ou plus) et **Git** : [nodejs.org](https://nodejs.org/fr/download) et [git-scm.com](https://git-scm.com).
 
-**2. Installez Git** : [git-scm.com](https://git-scm.com). Il sert au bouton « Mise à jour ». Sur Mac, le système peut le proposer tout seul.
+**2. Ouvrez un terminal** (Mac et Linux : « Terminal » ; Windows : « PowerShell ») et collez ces deux lignes, l'une après l'autre :
 
-**3. Téléchargez Cap Poste** : [le fichier ZIP](https://github.com/Floriandash/cap-poste/archive/refs/heads/main.zip), puis décompressez-le là où vous voulez le garder.
+```
+git clone https://github.com/Floriandash/cap-poste "$HOME/Cap-Poste"
+node "$HOME/Cap-Poste/src/launcher/start.js"
+```
 
-**4. Double-cliquez sur le fichier Cap Poste** du dossier :
+La préparation prend une à deux minutes la première fois, puis le tableau de bord s'ouvre dans votre navigateur. La fenêtre du terminal reste ouverte : c'est l'application qui tourne, la fermer l'arrête.
 
-| Votre ordinateur | Fichier | La première fois |
-|---|---|---|
-| Mac | `Cap Poste.command` | si macOS refuse : Réglages Système, Confidentialité et sécurité, « Ouvrir quand même » |
-| Windows | `Cap Poste.bat` | si Windows prévient : « Informations complémentaires », « Exécuter quand même » |
-| Linux | `Cap Poste.sh` | « Exécuter dans un terminal » |
-
-La préparation prend une à deux minutes la première fois, puis le tableau de bord s'ouvre dans votre navigateur. Une petite fenêtre reste ouverte : c'est l'application qui tourne, la fermer l'arrête.
+**Les fois suivantes**, double-cliquez sur le fichier **Cap Poste** du dossier `Cap-Poste` (`Cap Poste.command` sur Mac, `Cap Poste.bat` sur Windows, `Cap Poste.sh` sur Linux), ou relancez la deuxième ligne.
 
 Au premier lancement, un assistant propose d'ajouter votre CV, vos métiers et vos connexions. Chaque étape peut être ignorée ou remise à plus tard. Une IA est **facultative** (votre abonnement Claude ou ChatGPT, un modèle local ou une clé) : sans elle, des règles locales prennent le relais.
+
+## Désinstallation
+
+Fermez d'abord la fenêtre de l'application, puis collez dans un terminal :
+
+```
+node "$HOME/Cap-Poste/src/launcher/uninstall.js"
+```
+
+Elle demande confirmation, retire la recherche quotidienne de l'ordinateur, **copie vos données** (CV, candidatures, réglages) dans votre dossier personnel, puis supprime l'application. Pour tout effacer sans copie, ajoutez `--tout` à la fin : c'est définitif. Si le dossier est ailleurs, adaptez le chemin.
 
 ## Sur votre téléphone
 

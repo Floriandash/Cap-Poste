@@ -2,7 +2,7 @@
 
 ## 1.0.0 — Première version publique
 
-L'application s'appelle **Cap Poste**.
+L'application s'appelle **Cap Poste**. Elle s'installe et se désinstalle avec une commande ; ensuite tout se passe dans le tableau de bord web.
 
 - **Tout se passe dans le tableau de bord** : on ouvre l'application en double-cliquant sur le fichier « Cap Poste » (Mac, Windows, Linux).
 - **Offres** : recherche sur les sites français, note de chaque offre, ajout d'une annonce en collant son lien.
