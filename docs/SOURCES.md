@@ -72,13 +72,13 @@ Non retenus : JobTeaser et Figaro Emploi (`robots.txt` interdit la recherche), O
 
 Le format de HelloWork a été compris grâce à [job-scrapper](https://github.com/iliesseu28/job-scrapper) (licence MIT).
 
-## Ciblage et flux RSS (0.4.0)
+## Ciblage et flux RSS
 
 - **Métiers recherchés** (`targets`) : intitulés + mots-clés ; `relevance` = `strict` (intitulé), `normal` (intitulé ou début de description, défaut) ou `broad` (aucun filtre). Éditable dans *Recherche → Métiers recherchés* ou `data/search.local.json`.
 - **Flux RSS/Atom** (`sources.feeds`) : « Choisir le service public » (`https://place-ep-recrute.talent-soft.com/handlers/offerRss.ashx?LCID=1036`) est actif par défaut. Ajoutez les vôtres dans *Recherche → Flux RSS* après avoir vérifié leurs conditions d'utilisation. Lire un flux ne consomme aucun jeton IA.
 - **CV par métier** : *CV → Choisir quel CV pour quel métier* (fichier `data/cv/resumes.json`) ; sans choix, l'association est calculée d'après le contenu des CV.
 
-## Careerjet et JobSpy (0.6.0)
+## Careerjet et JobSpy
 
 - **Careerjet** : API éditeur v4 (`https://search.api.careerjet.net/v4/query`, authentification Basic avec votre clé, `locale_code=fr_FR`). Careerjet exige `user_ip` (variable facultative `CAREERJET_USER_IP`, sinon `127.0.0.1`) et `user_agent`. Non testée avec une vraie clé pendant le développement ; Careerjet doit être cité comme source (fait dans la fiche de l'offre).
 - **JobSpy** ([github.com/speedyapply/JobSpy](https://github.com/speedyapply/JobSpy), MIT) : bibliothèque Python appelée par `scripts/jobspy_bridge.py` (une requête JSON en entrée, JSON en sortie). Sites proposés : Indeed, HelloWork, LinkedIn, Glassdoor ; pays Indeed = France. **Activée par défaut**, ignorée tant que JobSpy n'est pas installé. Ces sites interdisent en général la collecte automatisée dans leurs conditions d'utilisation, et les descriptions LinkedIn / Glassdoor peuvent être partielles : vous pouvez la désactiver dans Agrégateurs. Aucune limite n'est ajoutée par ce programme : JobSpy applique les siennes (nombre de résultats, rythme) ; une recherche en échec (blocage, 429…) est journalisée et n'empêche pas les suivantes. Vous pouvez fixer vous-même `sources.jobspy.resultsWanted`, `maxQueries` ou `delayMs` dans `data/search.local.json`. Le programme ne se connecte jamais à votre compte sur ces sites. Non exercée sur les vrais sites pendant le développement (tests avec une fausse bibliothèque).
