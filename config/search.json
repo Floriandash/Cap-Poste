@@ -1,0 +1,73 @@
+{
+  "_comment": "Préférences de recherche par défaut (aucune donnée personnelle). Pour vos réglages perso : data/search.local.json (écrit par la page « Réglages ») ou variables .env — voir docs/COMMENT-CA-MARCHE.md.",
+  "targets": [],
+  "excludeTitleKeywords": [
+    "stage",
+    "stagiaire",
+    "alternance",
+    "apprenti",
+    "directeur",
+    "directrice",
+    "head of",
+    "vp ",
+    "senior",
+    "téléconseiller",
+    "télévendeur",
+    "vendeur",
+    "vendeuse"
+  ],
+  "contractTypes": [
+    "CDI",
+    "CDD"
+  ],
+  "maxAgeDays": 30,
+  "location": {
+    "home": "Paris",
+    "maxDistanceKm": 25,
+    "includeRemote": true,
+    "unknownLocation": "keep",
+    "places": [
+      {
+        "name": "Paris",
+        "insee": "75056",
+        "tier": 1
+      }
+    ]
+  },
+  "sources": {
+    "francetravail": {
+      "enabled": true
+    },
+    "jobspy": {
+      "enabled": true,
+      "sites": [
+        "indeed",
+        "hellowork"
+      ]
+    },
+    "feeds": [],
+    "careerSites": [],
+    "servicepublic": {
+      "enabled": true
+    },
+    "emploiterritorial": {
+      "enabled": true
+    },
+    "makesense": {
+      "enabled": true
+    },
+    "meteojob": {
+      "enabled": true
+    },
+    "talent": {
+      "enabled": true
+    },
+    "profilculture": {
+      "enabled": true
+    },
+    "hellowork": {
+      "enabled": true
+    }
+  },
+  "relevance": "normal"
+}

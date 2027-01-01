@@ -1,0 +1,91 @@
+name: Release
+
+# Une seule « Release » GitHub, toujours sur le dernier code de main : à chaque changement, après les tests, elle est recréée
+# (numéro de package.json, notes de CHANGELOG.md). Les anciennes versions, leurs étiquettes et les branches de travail « claude/… »
+# déjà reprises dans main sont ensuite supprimées, ainsi que les anciennes exécutions de la page Actions.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# une publication à la fois
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+# lecture seule par défaut : seul le travail de publication peut écrire
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+
+  release:
+    # aucune publication si la suite de tests échoue
+    needs: tests
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      actions: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Version et notes
+        id: v
+        run: |
+          version=$(node -p "require('./package.json').version")
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+          awk -v v="$version" '$0 ~ "^## " v " " {found=1; next} /^## / && found {exit} found' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "Version $version" > notes.md
+          cat notes.md
+      - name: Recréer la release sur ce commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ steps.v.outputs.tag }}"
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo "main a déjà avancé : la publication suivante s'en charge."
+            exit 0
+          fi
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release delete "$tag" --yes --cleanup-tag
+          fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title "Cap Poste $tag" --notes-file notes.md --latest
+      - name: Supprimer les anciennes versions et les branches de travail reprises dans main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          keep="${{ steps.v.outputs.tag }}"
+          # rien n'est effacé tant que la version à garder n'est pas en ligne
+          gh release view "$keep" >/dev/null
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[].tag_name' | while read -r old; do
+            if [ "$old" != "$keep" ]; then gh release delete "$old" --yes --cleanup-tag; fi
+          done
+          gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v" --jq '.[].ref' | while read -r ref; do
+            if [ "$ref" != "refs/tags/$keep" ]; then gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/${ref}"; fi
+          done
+          gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/claude/" --jq '.[].ref' | while read -r ref; do
+            branch="${ref#refs/heads/}"
+            # une branche sans lien avec main (historique remplacé) est laissée en place
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY/compare/main...$branch" --jq .ahead_by 2>/dev/null || echo inconnu)" = "0" ]; then
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/${ref}"
+            fi
+          done
+      - name: Effacer les anciennes exécutions de la page Actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # celles de main et des branches de travail, sauf pour ce commit ; les propositions en cours ne sont pas touchées
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?status=completed&per_page=100" \
+            --jq '.workflow_runs[] | select(.head_sha != env.GITHUB_SHA) | select(.head_branch == "main" or (.head_branch | startswith("claude/"))) | .id' > anciennes.txt
+          while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$id" || true; done < anciennes.txt

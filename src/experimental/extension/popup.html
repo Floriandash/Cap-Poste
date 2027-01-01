@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Cap Poste</title>
+<style>
+:root{color-scheme:light dark}
+body{font:14px/1.45 system-ui,sans-serif;width:320px;margin:0;padding:14px}
+h1{font-size:15px;margin:0 0 8px}p{margin:8px 0}
+select,button{font:inherit;width:100%;padding:9px;border-radius:100px;border:1px solid #8888;box-sizing:border-box}
+button{margin-top:10px;background:#2545ff;color:#fff;border:0;font-weight:600;cursor:pointer}button:disabled{opacity:.5;cursor:default}
+ul{margin:6px 0;padding-left:18px}.note{color:#777;font-size:12.5px}.bad{color:#c2410c}
+</style></head><body>
+<h1>Remplir ce formulaire</h1>
+<p id="etat" role="status">Recherche de l'application…</p>
+<label for="dossier" id="lab" hidden>Dossier validé à joindre</label>
+<select id="dossier" hidden></select>
+<button id="go" disabled>Remplir les champs</button>
+<div id="bilan"></div>
+<p class="note">Rien n'est envoyé : relisez tout, puis cliquez vous-même sur « Envoyer ».</p>
+<script src="config.js"></script><script src="popup.js"></script>
+</body></html>
